@@ -43,6 +43,7 @@ Collection of awesome tools, demos, and docs for ChatGPT, GPT-3, and GPT-4
 - [Unofficial API in Dart](https://github.com/MisterJimson/chatgpt_api_dart)
 - [ChatGPT (GPT-3.5-turbo) API Client in Golang](https://github.com/AlmazDelDiablo/gpt3-5-turbo-go)
 - [Free LLM API Hub](https://freellmapihub.com) - Free tiers and trial credits of LLM APIs, many of them OpenAI-compatible, each dated and linked to the provider's docs
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) and OpenAPI 3.1 REST endpoints (37 stateless clinical calculators, 8-language medical search, knowledge graph), plus 5 SKILL.md agent skills, prompt templates, and 15-language health guides (CC BY 4.0, non-diagnostic)
 
 ### Chrome Extensions
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, and context handoff for long chats.

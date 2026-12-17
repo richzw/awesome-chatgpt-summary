@@ -83,6 +83,7 @@ Collection of awesome tools, demos, and docs for ChatGPT, GPT-3, and GPT-4
 - AI 艺术 -  http://imgcreator.ai
 - AI 剪辑 -  https://opus.pro
 - AI 口播视频 -  https://www.spokesx.com - SpokesX: 面向创始人与营销团队的 AI 口播发言人与提示词短视频工作台（支持独立品牌空间、可复用数字人演员、生成前精确积分报价、发布前人工审阅与本地 MP4 下载；另提供 6 款免登录短视频规格与脚本规划工具 https://www.spokesx.com/tools）
+- AI 视频与图像 -  https://magichour.ai/ - Magic Hour: 面向创作者与团队的浏览器端 AI 视频、图像与音频生成编辑平台（支持文生视频、图生视频、口型同步、免费额度及开发者 API/SDK）
 - AI 图片 -  http://tryleap.ai
 - AI mail -  http://Chatgptforgmail.com
 - http://Emailmagic.ai - 1秒自动生成邮件回复，或一个指令快速生成邮件的工具

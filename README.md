@@ -243,6 +243,8 @@ Collection of awesome tools, demos, and docs for ChatGPT, GPT-3, and GPT-4
 - [perplexity.ai ](perplexity.ai ) 
 - [merlin.foyer.work ](merlin.foyer.work ) Chatgpt Plus
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc with free S1 Mini/S1/S1 Pro/S2/Coder/S3 models, premium S4/S4.1, API available, tools and reasoning supported.
+
 ### Other related 
 - [Vertex AI from Google](https://cloud.google.com/blog/products/ai-machine-learning/generative-ai-support-on-vertexai)
 

@@ -67,6 +67,7 @@ Collection of awesome tools, demos, and docs for ChatGPT, GPT-3, and GPT-4
 - [Multi-platform desktop app (Windows, Mac, Linux)](https://github.com/lencx/ChatGPT) powered by ChatGPT & Tauri
 - [Windows, Mac, Linux desktop app](https://github.com/sonnylazuardi/chatgpt-desktop)
 - [Jetbrain plugin Bito.ai](https://bito.ai/?_kx=cOkPlRdZNmxcTfcUf_SRpGwiefQwEBfNa1a_AYvwY9k%3D.Ysey7j)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Tutorials
 - [Create your first app using ChatGPT](https://genez.io/blog/create-your-first-app-using-chatgpt/)
